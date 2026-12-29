@@ -1,2 +1,2 @@
-# fluid-labs-excel
+# Fluid Dynamics Laboratory
 Swolalala!
