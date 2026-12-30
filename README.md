@@ -7,3 +7,5 @@ The name of the experiments in this repository are:
 - To verify Ergun's equation for the flow of fluid in glass packed bed
 - To find minimum fluidization velocity using Ergun's equation and from the plot for the glass bed in water
 - To find pressure head difference, pump efficiency and overall efficiency of centrifugal pump and reciprocating pump and plot of three quantities vs flow rate 
+- To find drag coefficient of different falling spheres in their designated fluids and plot the quantity vs the particle's Reynold's Number
+- To find the coefficient of velocity of the pitot tube and to plot the velocity at each point in the flowing cylinder
