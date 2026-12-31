@@ -14,3 +14,6 @@ The average velocity of the fluid flow is given as
 ```math
 \LARGE {v} = \frac{4 Q}{\pi D^2}
 ```
+where 
+- $`\Large Q`$ represents the flow rate through the pipe
+  
