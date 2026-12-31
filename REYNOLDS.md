@@ -16,6 +16,12 @@ The average velocity of the fluid flow is given as
 ```
 where 
 - $`\Large Q`$ represents the flow rate through the pipe
+
+For determining the type of flow:
+- If $`\Large mathrm{Re} < 1800`$, the flow is laminar.
+- If $`\Large 1800 < mathrm{Re} < 2100`$, the flow is transition.
+- If $`\Large mathrm{Re} >2100`$, the flow is turbulant.
+
   
 ## Observed data from the experiment
 In the experiment, water is flowing through a glass pipe of diameter 1.4 cm. We have taken seven readings for different flow rates. We have measured the flow rate through a measuring cylinder and stopwatch. The observed data are as follows.
@@ -30,3 +36,6 @@ In the experiment, water is flowing through a glass pipe of diameter 1.4 cm. We 
 | 6     | 450                  | 20.05    |
 | 7     | 600                  | 20.75    |
 
+In the excel sheet created, All the three columns above are in columns A, B, and C respectively, taking the rows from 1 to 8.
+
+## Necessary Calculation
