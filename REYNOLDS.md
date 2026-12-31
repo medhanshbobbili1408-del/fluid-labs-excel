@@ -24,17 +24,18 @@ For determining the type of flow:
 
   
 ## Observed data from the experiment
-In the experiment, water is flowing through a glass pipe of diameter 1.4 cm. We have taken seven readings for different flow rates. We have measured the flow rate through a measuring cylinder and stopwatch. The observed data are as follows.
+In the experiment, water is flowing through a glass pipe of diameter 1.4 cm. We have taken seven readings for different flow rates and the type of flow observed. We have measured the flow rate through a measuring cylinder and stopwatch. The observed data are as follows.
 
-| S.No. | Water collected (ml) | Time (s) |
-|-------|----------------------|----------|
-| 1     | 100                  | 35.58    |
-| 2     | 210                  | 35.55    |
-| 3     | 380                  | 35.46    |
-| 4     | 390                  | 20.11    |
-| 5     | 410                  | 20.28    |
-| 6     | 450                  | 20.05    |
-| 7     | 600                  | 20.75    |
+| S.No. | Water collected (ml) | Time (s) | Type of flow (Observed) |
+|-------|----------------------|----------|-------------------------|
+| 1     | 100                  | 35.58    | Laminar                 |
+| 2     | 210                  | 35.55    | Laminar                 |
+| 3     | 380                  | 35.46    | Laminar                 |
+| 4     | 390                  | 20.11    | Transient               |
+| 5     | 410                  | 20.28    | Transient               |
+| 6     | 450                  | 20.05    | Turbulant               |
+| 7     | 600                  | 20.75    | Turbulant               |
+
 
 In the excel sheet created, All the three columns above are in columns A, B, and C respectively, taking the rows from 1 to 8.
 
