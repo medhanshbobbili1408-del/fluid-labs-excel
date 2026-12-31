@@ -18,6 +18,7 @@ where
 - $`\Large Q`$ represents the flow rate through the pipe
   
 ## Observed data from the experiment
+In the experiment, water is flowing through a glass pipe of diameter 1.4 cm. We have taken seven readings for different flow rates. We have measured the flow rate through a measuring cylinder and stopwatch. The observed data are as follows.
 
 | S.No. | Water collected (ml) | Time (s) |
 |-------|----------------------|----------|
@@ -28,3 +29,4 @@ where
 | 5     | 410                  | 20.28    |
 | 6     | 450                  | 20.05    |
 | 7     | 600                  | 20.75    |
+
