@@ -19,4 +19,4 @@ where
   
 ## Observed data from the experiment
 
-$`\LARGE \del`$
+$`\LARGE \nu`$
