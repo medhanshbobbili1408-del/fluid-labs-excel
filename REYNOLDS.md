@@ -18,9 +18,9 @@ where
 - $`\Large Q`$ represents the flow rate through the pipe
 
 For determining the type of flow:
-- If $`\Large mathrm{Re} < 1800`$, the flow is laminar.
-- If $`\Large 1800 < mathrm{Re} < 2100`$, the flow is transition.
-- If $`\Large mathrm{Re} >2100`$, the flow is turbulant.
+- If $`\Large {Re} < 1800`$, the flow is laminar.
+- If $`\Large 1800 < {Re} < 2100`$, the flow is transition.
+- If $`\Large {Re} >2100`$, the flow is turbulant.
 
   
 ## Observed data from the experiment
