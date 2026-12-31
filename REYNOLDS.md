@@ -9,3 +9,8 @@ where
 - $`\Large {v}`$ represents average velocity of the flowing fluid (unit = $`\frac{m}{s}`$)
 - $`\Large {D}`$ represents inner diameter of the pipe where the fluid is flowing (unit = $`{m}`$)
 - $`\Large {\mu}`$ represents dynamic viscosity of the fluid (unit = $`\frac{N s}{m^2}`$)
+
+The average velocity of the fluid flow is given as
+```math
+\LARGE {v} = \frac{4 Q}{\pi D^2}
+```
