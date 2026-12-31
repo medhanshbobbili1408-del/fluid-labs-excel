@@ -3,7 +3,7 @@ This Repository contains the raw data points of the experiment, finding required
 
 ## Key excel features used
 -**Automated Calculations:** Used dynamics array formulas for necessary calculations in each experiment
--**Functions and Tools Used:** =POWER(number, power), =IF(logical test, [value_if_true], [value_if_false]), =PI(), "Insert" Ribbon -> Charts -> Scatter/Bubble charts -> Scatter for plotting data, Format Chart Area
+-**Functions and Tools Used:** =POWER(number, power), =IF(logical test, [value_if_true], [value_if_false]), =PI(), =AVERAGE(number1, [number2],...), =TRANSPOSE(array), "Insert" Ribbon -> Charts -> Scatter/Bubble charts -> Scatter for plotting data, Format Chart Area
 
 ## Experiments in this Repository
 |S.No|Experiment|Content|
