@@ -6,6 +6,6 @@
 
 where
 - $`\Large {\rho}`$ represents density of the flowing fluid (unit = $`\frac{kg}{m^3}`$)
-- $`\Large {v}`$ represents average velocity of the flowing fluid
-- $`\Large {D}`$ represents inner diameter of the pipe where the fluid is flowing
-- $`\Large {\mu}`$ represents dynamic viscosity of the fluid
+- $`\Large {v}`$ represents average velocity of the flowing fluid (unit = $`\frac{m}{s}`$)
+- $`\Large {D}`$ represents inner diameter of the pipe where the fluid is flowing (unit = $`{m}`$)
+- $`\Large {\mu}`$ represents dynamic viscosity of the fluid (unit = $`\frac{N s}{m^2}`$)
