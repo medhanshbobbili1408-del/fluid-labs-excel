@@ -64,7 +64,6 @@ For determining the type for flow using the above Re comparison, the excel formu
 
 This data is in column H.
 
-```python
-x = 5
-print(x)
-```
+The link of excel for this experiment:
+
+[Reynolds Number Graph](REYNOLDS_GRAPH.xlsx)
