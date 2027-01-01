@@ -64,6 +64,17 @@ For determining the type for flow using the above Re comparison, the excel formu
 
 This data is in column H.
 
+On doing this, The calculated data found are shown below
+| Q (m^3/s) | Average Velocity (in m/s) | Reynold's Number | Type of flow (Calculated) |
+| ---: | ---: | ---: | :--- |
+| 2.81057E-06 | 0.018257786 | 254.0844918 | Laminar |
+| 5.90717E-06 | 0.038373705 | 534.0277092 | Laminar |
+| 1.07163E-05 | 0.069614372 | 968.7884837 | Laminar |
+| 1.93933E-05 | 0.125981445 | 1753.220898 | Laminar |
+| 2.0217E-05 | 0.131331817 | 1827.679364 | Transient |
+| 2.24439E-05 | 0.145798207 | 2029.000897 | Transient |
+| 2.89157E-05 | 0.187839618 | 2614.070232 | Turbulant |
+
 The link of excel for this experiment:
 
 [Reynolds Number Graph](REYNOLDS_GRAPH.xlsx)
