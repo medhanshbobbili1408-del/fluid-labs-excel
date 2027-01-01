@@ -52,7 +52,7 @@ To calculate average velocity, the above mentioned formula is used. The excel fo
 
 The average velocity data is in column F.
 
-Similarly, the above mentioned formula for Reynolds Number is used. The density and viscosity of water is taken as 1000 $`\frac{kg}{m^3}`$ and $`1.006 \times 10^{-6}`$ $`{Pa} {s}`$. The excel formula is
+Similarly, the above mentioned formula for Reynolds Number is used. The density and viscosity of water is taken as 1000 $`{kg} {m^{-3}}`$ and $`1.006 \times 10^{-6}`$ $`{Pa} {s}`$. The excel formula is
 
 =(1000*F2#*0.014)/(1.006E-6)
 
