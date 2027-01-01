@@ -42,7 +42,15 @@ In the excel sheet created, All the three columns above are in columns A, B, C a
 ## Necessary Calculation
 For calculation of flow rate, The amount of water collected is divided with the time taken. The data of water collected is in column B and the time taken is in column C and all the data points are from row 2 to 8. And the water collected is in $`ml`$ and has to be converted to $`m^3`$. So the excel formula is 
 
-=(B2:B8*1e-6)/C2:C8
+=(B2:B8*0.000001)/C2:C8
 
-The calculated flow rate is in column E. 
+The calculated flow rate is in column E and its unit is $`\frac{m^3}{s}`$.
+
+To calculate average velocity, the above mentioned formula is used. The excel formula is
+
+=(4*E2#)/(PI()*POWER(0.014, 2))
+
+The average velocity data is in column F.
+
+Similarly, the above mentioned formula for Reynolds Number is used. The density and viscosity of water is taken as 1000$`\frac{kg}{m^3}`$ and $`1.006 x 10^(-6)`$
 
