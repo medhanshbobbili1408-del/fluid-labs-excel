@@ -57,3 +57,9 @@ Similarly, the above mentioned formula for Reynolds Number is used. The density 
 =(1000*F2#*0.014)/(1.006E-6)
 
 This set of data is in column G
+
+For determining the type for flow using the above Re comparison, the excel formula is
+
+=IF(G2#<1800, "Laminar", IF(G2#<=2100, "Transient", "Turbulant"))
+
+This data is in column H.
