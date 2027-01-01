@@ -42,7 +42,7 @@ In the excel sheet created, All the three columns above are in columns A, B, C a
 ## Necessary Calculation
 -For calculation of flow rate, The amount of water collected is divided with the time taken. The data of water collected is in column B and the time taken is in column C and all the data points are from row 2 to 8. So the excel formula is 
  ```math
- \LARGE B2:B8/C2:C8
+ \LARGE =B2:B8/C2:C8
  ```
  The calculated flow rate is in column E.
 
