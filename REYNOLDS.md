@@ -37,6 +37,8 @@ In the experiment, water is flowing through a glass pipe of diameter 1.4 cm. We 
 | 7     | 600                  | 20.75    | Turbulant               |
 
 
-In the excel sheet created, All the three columns above are in columns A, B, and C respectively, taking the rows from 1 to 8.
+In the excel sheet created, All the three columns above are in columns A, B, C and D respectively, taking the rows from 1 to 8.
 
 ## Necessary Calculation
+For calculation of flow rate, The amount of water collected is divided with the time taken. The data of water collected is in column B and the time taken is in column C, so the excel formula is 
+
