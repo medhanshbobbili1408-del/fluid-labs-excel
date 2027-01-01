@@ -5,17 +5,17 @@
 ```
 
 where
-- $`\Large {\rho}`$ represents density of the flowing fluid (unit = $`\frac{kg}{m^3}`$)
-- $`\Large {v}`$ represents average velocity of the flowing fluid (unit = $`\frac{m}{s}`$)
+- $`\Large {\rho}`$ represents density of the flowing fluid (unit = $`{kg}{m^{-3}}`$)
+- $`\Large {v}`$ represents average velocity of the flowing fluid (unit = $`{m}{s^{-1}}`$)
 - $`\Large {D}`$ represents inner diameter of the pipe where the fluid is flowing (unit = $`{m}`$)
-- $`\Large {\mu}`$ represents dynamic viscosity of the fluid (unit = $`\frac{N s}{m^2}`$)
+- $`\Large {\mu}`$ represents dynamic viscosity of the fluid (unit = $`{N}{s}{m^{-2}}`$)
 
 The average velocity of the fluid flow is given as
 ```math
 \LARGE {v} = \frac{4 Q}{\pi D^2}
 ```
 where 
-- $`\Large Q`$ represents the flow rate through the pipe
+- $`\Large Q`$ represents the flow rate through the pipe (unit = $`{m^{3}}{s^{-1}}`$
 
 For determining the type of flow:
 - If $`\Large {Re} < 1800`$, the flow is laminar.
@@ -44,13 +44,13 @@ For calculation of flow rate, The amount of water collected is divided with the 
 
 `=(B2:B8*1E-6)/C2:C8`
 
-The calculated flow rate is in column E and its unit is $`\frac{m^3}{s}`$.
+The calculated flow rate is in column E and its unit is $`{m^{3}}{s^{-1}}`$.
 
 To calculate average velocity, the above mentioned formula is used. The excel formula is
 
 `=(4*E2#)/(PI()*POWER(0.014, 2))`
 
-The average velocity data is in column F.
+The average velocity data is in column F and its unit is $`{m}{s^{-1}}`$
 
 Similarly, the above mentioned formula for Reynolds Number is used. The density and viscosity of water is taken as 1000 $`{kg} {m^{-3}}`$ and $`1.006 \times 10^{-6}`$ $`{Pa} {s}`$. The excel formula is
 
